@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Random User App</string>
+    <string name="prev">PREV</string>
+    <string name="next">NEXT</string>
+</resources>
